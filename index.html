@@ -1,0 +1,161 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <title>Event Management Company</title> 
+ 
+    <style> 
+        body { 
+            font-family: Arial; 
+            margin: 0; 
+            background: #f4f4f4; 
+        } 
+ 
+        header { 
+            background: #8e44ad; 
+            color: white; 
+            text-align: center; 
+            padding: 25px; 
+        } 
+ 
+        .container { 
+            width: 90%; 
+            max-width: 900px; 
+            margin: auto; 
+            padding: 20px 0; 
+        } 
+ 
+        /* Event Cards */ 
+        .event { 
+            background: white; 
+            padding: 15px; 
+            margin: 15px 0; 
+            border-radius: 8px; 
+            border-left: 5px solid #8e44ad; 
+        } 
+ 
+        .event h3 { 
+            margin-top: 0; 
+        } 
+ 
+        .btn { 
+            display: inline-block; 
+            margin-top: 8px; 
+            padding: 8px 12px; 
+            background: #8e44ad; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 5px; 
+        } 
+ 
+        /* Booking form */ 
+        .booking-form input, .booking-form select, .booking-form button 
+{ 
+            width: 100%; 
+            padding: 10px; 
+            margin: 8px 0; 
+            border-radius: 5px; 
+            border: 1px solid #ccc; 
+        } 
+ 
+        .booking-form button { 
+            background: #8e44ad; 
+            color: white; 
+            border: none; 
+        } 
+ 
+        /* Testimonials */ 
+        .testimonial { 
+            background: white; 
+            padding: 15px; 
+            border-radius: 8px; 
+            margin: 15px 0; 
+            border-left: 5px solid #f39c12; 
+        } 
+ 
+        .testimonial p { 
+            margin: 5px 0; 
+        } 
+ 
+    </style> 
+</head> 
+ 
+<body> 
+ 
+    <header> 
+        <h1>Royal Events</h1> 
+        <p>We Organize Your Happiness</p> 
+    </header> 
+ 
+    <div class="container"> 
+ 
+        <!-- Event Listings --> 
+        <h2>Our Events</h2> 
+ 
+        <div class="event"> 
+            <h3>Wedding Event</h3> 
+            <p>Beautiful wedding setups with decoration, catering & 
+venue management.</p> 
+            <p><b>Starting at: ₹50,000</b></p> 
+            <a href="#" class="btn">Book Now</a> 
+        </div> 
+ 
+        <div class="event"> 
+            <h3>Corporate Event</h3> 
+            <p>From office parties to conferences, we manage everything 
+professionally.</p> 
+            <p><b>Starting at: ₹30,000</b></p> 
+            <a href="#" class="btn">Book Now</a> 
+        </div> 
+ 
+        <div class="event"> 
+            <h3>Birthday Parties</h3> 
+            <p>Fun & theme-based birthday celebrations for kids and 
+adults.</p> 
+            <p><b>Starting at: ₹15,000</b></p> 
+            <a href="#" class="btn">Book Now</a> 
+        </div> 
+ 
+        <!-- Booking Form --> 
+        <h2>Book Your Event</h2> 
+ 
+        <div class="booking-form"> 
+            <input type="text" placeholder="Your Name"> 
+            <input type="text" placeholder="Phone Number"> 
+            <input type="email" placeholder="Email Address"> 
+ 
+            <select> 
+                <option>Select Event Type</option> 
+                <option>Wedding</option> 
+                <option>Corporate</option> 
+                <option>Birthday Party</option> 
+                <option>Concert / Music Show</option> 
+            </select> 
+ 
+            <button>Submit Booking</button> 
+        </div> 
+ 
+        <!-- Testimonials --> 
+        <h2>Client Testimonials</h2> 
+ 
+        <div class="testimonial"> 
+            <p>"Our wedding was like a dream! Amazing decoration & 
+planning."</p> 
+            <p><b>- Rahul & Priya</b></p> 
+        </div> 
+ 
+        <div class="testimonial"> 
+            <p>"Perfect corporate event setup. Professional & 
+smooth."</p> 
+            <p><b>- Infoserve Pvt. Ltd.</b></p> 
+        </div> 
+ 
+        <div class="testimonial"> 
+            <p>"Best birthday organizers! Kids loved everything."</p> 
+            <p><b>- Neha</b></p> 
+        </div> 
+ 
+    </div> 
+ 
+</body> 
+</html>
